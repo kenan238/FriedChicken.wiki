@@ -18,4 +18,4 @@
 Every line in the program is inspected for chickens, and the corresponding number of chickens are pushed onto the stack. Execution is done directly on the stack, which may make the program susceptible to arbitrary chicken injection attacks.
 
 #### You can write chicken and fried randomly. "fried chicken" is same as "chicken chicken" or "chicken fried".
-#### But you have to put atleast 3 frieds in your code.
+#### But you have to put atleast 1 fried in your code.
