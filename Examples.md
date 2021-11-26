@@ -185,7 +185,7 @@ chicken chicken chicken
 chicken chicken fried chicken chicken chicken chicken chicken
 ```
 
-Deadfish:
+Deadfish (Takes a specific set of characters to get its output):
 ```
 chicken fried chicken chicken chicken chicken chicken chicken chicken chicken
 chicken chicken chicken chicken chicken chicken
